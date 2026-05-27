@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Page Not Found | Md. Saifullah Al Taheri</title>
+  <meta name="robots" content="noindex" />
+  <link rel="stylesheet" href="/css/style.css" />
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml" />
+  <style>
+    .not-found-wrap {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 2rem;
+    }
+    .not-found-num {
+      font-family: var(--display);
+      font-size: clamp(7rem, 22vw, 16rem);
+      font-style: italic;
+      font-weight: 400;
+      color: var(--terra);
+      opacity: 0.15;
+      line-height: 1;
+      display: block;
+      margin-bottom: -1rem;
+    }
+  </style>
+</head>
+<body>
+
+<nav role="navigation" aria-label="Main navigation">
+  <a href="/index.html" class="nav-logo">Saifullah<span>.</span></a>
+  <ul class="nav-links" role="list">
+    <li><a href="/index.html">Home</a></li>
+    <li><a href="/pages/research.html">Research</a></li>
+    <li><a href="/pages/contact.html" class="nav-cta">Contact</a></li>
+  </ul>
+  <div class="hamburger" role="button" aria-label="Toggle menu" tabindex="0">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<main>
+  <div class="not-found-wrap">
+    <div>
+      <span class="not-found-num">404</span>
+      <h1 style="font-size:clamp(1.8rem,4vw,2.8rem); margin-bottom:1rem;">
+        Page Not Found
+      </h1>
+      <p style="max-width:400px; margin:0 auto 2.5rem; font-size:1.05rem;">
+        This page doesn't exist or has been moved. Head back to the homepage to explore from there.
+      </p>
+      <a href="/index.html" class="btn btn-terra">Back to Homepage</a>
+    </div>
+  </div>
+</main>
+
+<script src="/js/main.js"></script>
+</body>
+</html>

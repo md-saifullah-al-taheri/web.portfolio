@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="12" fill="#faf7f2"/>
+  <text x="32" y="38" font-family="Georgia, serif" font-size="22" font-weight="400"
+    font-style="italic" text-anchor="middle" fill="#b5674a">SAT</text>
+  <rect x="12" y="44" width="40" height="1" rx="0.5" fill="#b5674a" opacity="0.4"/>
+</svg>

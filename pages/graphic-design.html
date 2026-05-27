@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Graphic Design Portfolio | Md. Saifullah Al Taheri — Designer Bangladesh</title>
+  <meta name="description" content="Graphic design portfolio of Md. Saifullah Al Taheri — social media graphics, posters, infographics, and branding with Adobe Photoshop, Illustrator, and Canva." />
+  <meta name="keywords" content="Saifullah Al Taheri graphic design, graphic designer Bangladesh, Canva designer, Adobe Photoshop, social media design, poster design Bangladesh" />
+  <meta name="author" content="Md. Saifullah Al Taheri" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://saifullahaltaheri.github.io/pages/graphic-design.html" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml" />
+</head>
+<body>
+<nav role="navigation" aria-label="Main navigation">
+  <a href="../index.html" class="nav-logo">Saifullah<span>.</span></a>
+  <ul class="nav-links" role="list">
+    <li><a href="../index.html">Home</a></li>
+    <li><a href="experience.html">Experience</a></li>
+    <li><a href="research.html">Research</a></li>
+    <li><a href="writing.html">Writing</a></li>
+    <li><a href="graphic-design.html">Design</a></li>
+    <li><a href="web-dev.html">Web Dev</a></li>
+    <li><a href="cv.html">CV</a></li>
+    <li><a href="contact.html" class="nav-cta">Contact</a></li>
+  </ul>
+  <div class="hamburger" role="button" aria-label="Toggle menu" tabindex="0"><span></span><span></span><span></span></div>
+</nav>
+<main>
+<section class="page-hero">
+  <div class="page-hero-deco page-hero-deco-1"></div>
+  <div class="page-hero-deco page-hero-deco-2"></div>
+  <div class="container page-hero-content">
+    <p class="page-hero-label">Visual Work</p>
+    <h1 class="page-hero-title">Graphic <em>Design</em></h1>
+    <p class="page-hero-desc">Visual communication through Adobe Photoshop, Illustrator, Premiere Pro, and Canva — social media content, posters, infographics, and brand materials.</p>
+  </div>
+</section>
+
+<!-- TOOLS STRIP -->
+<section style="background:#fff;padding:1.75rem 0;border-bottom:1px solid var(--cream-dark);">
+  <div class="container">
+    <div style="display:flex;flex-wrap:wrap;gap:0.75rem;align-items:center;">
+      <span style="font-family:var(--ui);font-size:0.7rem;font-weight:700;color:var(--ink-light);letter-spacing:0.1em;text-transform:uppercase;">Tools:</span>
+      <span class="skill-chip">Adobe Photoshop</span>
+      <span class="skill-chip">Adobe Illustrator</span>
+      <span class="skill-chip">Adobe Premiere Pro</span>
+      <span class="skill-chip">Canva</span>
+      <span class="skill-chip">CapCut</span>
+    </div>
+  </div>
+</section>
+
+<!-- PORTFOLIO GRID -->
+<section class="section" style="background:#fff;">
+  <div class="container">
+    <div class="section-header reveal" style="margin-bottom:2.5rem;">
+      <p class="eyebrow">Portfolio</p>
+      <h2>Design Work</h2>
+    </div>
+
+    <div class="filters reveal">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="social">Social Media</button>
+      <button class="filter-btn" data-filter="poster">Posters</button>
+      <button class="filter-btn" data-filter="infographic">Infographics</button>
+      <button class="filter-btn" data-filter="branding">Branding</button>
+      <button class="filter-btn" data-filter="event">Event Materials</button>
+    </div>
+
+    <!--
+      TO ADD DESIGNS:
+      1. Put images in assets/img/design/
+      2. Replace each <div class="port-placeholder"> with:
+         <img src="../assets/img/design/your-file.jpg" alt="Description" loading="lazy" />
+      3. Update data-category: social | poster | infographic | branding | event
+      4. Update .port-info text
+    -->
+    <div class="port-grid reveal" id="design-grid">
+
+      <div class="port-item" data-category="social">
+        <div class="port-placeholder"><span>🎨</span><p>Social Media</p></div>
+        <div class="port-overlay"><div class="port-info"><h4>[Post Title]</h4><p>Social Media · Canva / Photoshop</p></div></div>
+      </div>
+
+      <div class="port-item" data-category="poster">
+        <div class="port-placeholder"><span>📋</span><p>Poster</p></div>
+        <div class="port-overlay"><div class="port-info"><h4>[Poster Title]</h4><p>Poster · Adobe Illustrator</p></div></div>
+      </div>
+
+      <div class="port-item" data-category="infographic">
+        <div class="port-placeholder"><span>📊</span><p>Infographic</p></div>
+        <div class="port-overlay"><div class="port-info"><h4>[Infographic Title]</h4><p>Infographic · Canva / Illustrator</p></div></div>
+      </div>
+
+      <div class="port-item" data-category="event">
+        <div class="port-placeholder"><span>🎪</span><p>Event Material</p></div>
+        <div class="port-overlay"><div class="port-info"><h4>[Event Title]</h4><p>Event Design · Photoshop</p></div></div>
+      </div>
+
+      <div class="port-item" data-category="branding">
+        <div class="port-placeholder"><span>✦</span><p>Branding</p></div>
+        <div class="port-overlay"><div class="port-info"><h4>[Brand Asset]</h4><p>Branding · Illustrator</p></div></div>
+      </div>
+
+      <div class="port-item" data-category="social">
+        <div class="port-placeholder"><span>📱</span><p>Social Media</p></div>
+        <div class="port-overlay"><div class="port-info"><h4>[Post Title]</h4><p>Social Media · Canva</p></div></div>
+      </div>
+
+    </div>
+
+    <div style="margin-top:2rem;padding:2rem;border:1.5px dashed var(--cream-dark);border-radius:var(--radius);text-align:center;" role="note">
+      <p style="font-family:var(--display);font-style:italic;color:var(--ink-faint);font-size:0.95rem;">Upload your images to <code style="font-style:normal;color:var(--terra);font-family:var(--ui);">assets/img/design/</code> and replace the placeholders with &lt;img&gt; tags.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
+  <button class="lightbox-close" id="lightbox-close" aria-label="Close">&times;</button>
+  <img id="lightbox-img" src="" alt="" />
+</div>
+
+<footer role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+      <div><div class="footer-logo">Saifullah<span>.</span></div><p class="footer-tagline">Economics Researcher &amp; Digital Creative, Dhaka, Bangladesh.</p></div>
+      <div><p class="footer-heading">Portfolio</p><ul class="footer-links"><li><a href="experience.html">Experience</a></li><li><a href="research.html">Research</a></li><li><a href="writing.html">Writing</a></li><li><a href="graphic-design.html">Design</a></li><li><a href="web-dev.html">Web Dev</a></li></ul></div>
+      <div><p class="footer-heading">More</p><ul class="footer-links"><li><a href="cv.html">CV</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><span>&copy; 2025 Md. Saifullah Al Taheri.</span><div class="footer-socials"><a href="#" class="footer-social" aria-label="LinkedIn">in</a><a href="#" class="footer-social" aria-label="GitHub">gh</a><a href="mailto:md.saifullah.taheri@gmail.com" class="footer-social" aria-label="Email">@</a></div></div>
+  </div>
+</footer>
+<script src="../js/main.js"></script>
+</body>
+</html>

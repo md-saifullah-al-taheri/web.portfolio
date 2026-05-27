@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://saifullahaltaheri.github.io/</loc><changefreq>monthly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://saifullahaltaheri.github.io/pages/research.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://saifullahaltaheri.github.io/pages/experience.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://saifullahaltaheri.github.io/pages/cv.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://saifullahaltaheri.github.io/pages/writing.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://saifullahaltaheri.github.io/pages/about.html</loc><changefreq>yearly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://saifullahaltaheri.github.io/pages/graphic-design.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://saifullahaltaheri.github.io/pages/web-dev.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://saifullahaltaheri.github.io/pages/contact.html</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
+</urlset>
